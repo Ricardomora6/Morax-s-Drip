@@ -1,0 +1,727 @@
+[
+  {
+    "id": "tee-001",
+    "name": "Playera 01",
+    "collection": "Drop 01",
+    "category": "Playeras",
+    "price": 349,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/tee-001/cover.webp",
+      "front": "assets/products/tee-001/front.webp",
+      "back": "assets/products/tee-001/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "tee-002",
+    "name": "Playera 02",
+    "collection": "Drop 01",
+    "category": "Playeras",
+    "price": 349,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      },
+      {
+        "name": "Blanco",
+        "hex": "#f2f2f2",
+        "images": {
+          "cover": "assets/products/tee-002/blanco-cover.webp",
+          "front": "assets/products/tee-002/blanco-front.webp",
+          "back": "assets/products/tee-002/blanco-back.webp"
+        },
+        "spin": {
+          "enabled": false,
+          "frames": []
+        }
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/tee-002/cover.webp",
+      "front": "assets/products/tee-002/front.webp",
+      "back": "assets/products/tee-002/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "tee-003",
+    "name": "Playera 03",
+    "collection": "Drop 01",
+    "category": "Playeras",
+    "price": 349,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/tee-003/cover.webp",
+      "front": "assets/products/tee-003/front.webp",
+      "back": "assets/products/tee-003/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "tee-004",
+    "name": "Playera 04",
+    "collection": "Drop 01",
+    "category": "Playeras",
+    "price": 349,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/tee-004/cover.webp",
+      "front": "assets/products/tee-004/front.webp",
+      "back": "assets/products/tee-004/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "tee-005",
+    "name": "Playera 05",
+    "collection": "Drop 01",
+    "category": "Playeras",
+    "price": 349,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": false,
+    "images": {
+      "cover": "assets/products/tee-005/cover.webp",
+      "front": "assets/products/tee-005/front.webp",
+      "back": "assets/products/tee-005/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "tee-006",
+    "name": "Playera 06",
+    "collection": "Drop 01",
+    "category": "Playeras",
+    "price": 349,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/tee-006/cover.webp",
+      "front": "assets/products/tee-006/front.webp",
+      "back": "assets/products/tee-006/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "tee-007",
+    "name": "Playera 07",
+    "collection": "Drop 01",
+    "category": "Playeras",
+    "price": 349,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/tee-007/cover.webp",
+      "front": "assets/products/tee-007/front.webp",
+      "back": "assets/products/tee-007/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "tee-008",
+    "name": "Playera 08",
+    "collection": "Drop 01",
+    "category": "Playeras",
+    "price": 349,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/tee-008/cover.webp",
+      "front": "assets/products/tee-008/front.webp",
+      "back": "assets/products/tee-008/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "tee-009",
+    "name": "Playera 09",
+    "collection": "Drop 01",
+    "category": "Playeras",
+    "price": 349,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/tee-009/cover.webp",
+      "front": "assets/products/tee-009/front.webp",
+      "back": "assets/products/tee-009/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "tee-010",
+    "name": "Playera 10",
+    "collection": "Drop 01",
+    "category": "Playeras",
+    "price": 349,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/tee-010/cover.webp",
+      "front": "assets/products/tee-010/front.webp",
+      "back": "assets/products/tee-010/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "tee-011",
+    "name": "Playera 11",
+    "collection": "Drop 01",
+    "category": "Playeras",
+    "price": 349,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/tee-011/cover.webp",
+      "front": "assets/products/tee-011/front.webp",
+      "back": "assets/products/tee-011/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "tee-012",
+    "name": "Playera 12",
+    "collection": "Drop 01",
+    "category": "Playeras",
+    "price": 349,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/tee-012/cover.webp",
+      "front": "assets/products/tee-012/front.webp",
+      "back": "assets/products/tee-012/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "tee-013",
+    "name": "Playera 13",
+    "collection": "Drop 01",
+    "category": "Playeras",
+    "price": 349,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/tee-013/cover.webp",
+      "front": "assets/products/tee-013/front.webp",
+      "back": "assets/products/tee-013/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "tee-014",
+    "name": "Playera 14",
+    "collection": "Drop 01",
+    "category": "Playeras",
+    "price": 349,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/tee-014/cover.webp",
+      "front": "assets/products/tee-014/front.webp",
+      "back": "assets/products/tee-014/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "hoodie-001",
+    "name": "Gothic Crown Hoodie",
+    "collection": "Drop 01",
+    "category": "Sudaderas",
+    "price": 699,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/hoodie-001/cover.webp",
+      "front": "assets/products/hoodie-001/front.webp",
+      "back": "assets/products/hoodie-001/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "hoodie-002",
+    "name": "Sudadera 02",
+    "collection": "Drop 01",
+    "category": "Sudaderas",
+    "price": 699,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/hoodie-002/cover.webp",
+      "front": "assets/products/hoodie-002/front.webp",
+      "back": "assets/products/hoodie-002/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "hoodie-003",
+    "name": "Sudadera 03",
+    "collection": "Drop 01",
+    "category": "Sudaderas",
+    "price": 699,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/hoodie-003/cover.webp",
+      "front": "assets/products/hoodie-003/front.webp",
+      "back": "assets/products/hoodie-003/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "hoodie-004",
+    "name": "Sudadera 04",
+    "collection": "Drop 01",
+    "category": "Sudaderas",
+    "price": 699,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/hoodie-004/cover.webp",
+      "front": "assets/products/hoodie-004/front.webp",
+      "back": "assets/products/hoodie-004/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "sweater-001",
+    "name": "Suéter 01",
+    "collection": "Drop 01",
+    "category": "Suéteres",
+    "price": 599,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/sweater-001/cover.webp",
+      "front": "assets/products/sweater-001/front.webp",
+      "back": "assets/products/sweater-001/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "sweater-002",
+    "name": "Suéter 02",
+    "collection": "Drop 01",
+    "category": "Suéteres",
+    "price": 599,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/sweater-002/cover.webp",
+      "front": "assets/products/sweater-002/front.webp",
+      "back": "assets/products/sweater-002/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "sweater-003",
+    "name": "Suéter 03",
+    "collection": "Drop 01",
+    "category": "Suéteres",
+    "price": 599,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": false,
+    "images": {
+      "cover": "assets/products/sweater-003/cover.webp",
+      "front": "assets/products/sweater-003/front.webp",
+      "back": "assets/products/sweater-003/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "sweater-004",
+    "name": "Suéter 04",
+    "collection": "Drop 01",
+    "category": "Suéteres",
+    "price": 599,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/sweater-004/cover.webp",
+      "front": "assets/products/sweater-004/front.webp",
+      "back": "assets/products/sweater-004/back.webp"
+    },
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  },
+  {
+    "id": "set-001",
+    "name": "Conjunto 01",
+    "collection": "Drop 01",
+    "category": "Conjuntos",
+    "price": 999,
+    "currency": "MXN",
+    "colors": [
+      {
+        "name": "Negro",
+        "hex": "#161616"
+      }
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "available": true,
+    "images": {
+      "cover": "assets/products/set-001/cover.webp"
+    },
+    "pieces": [
+      {
+        "name": "Pieza 1",
+        "images": {
+          "front": "assets/products/set-001/pieza-1-front.webp",
+          "back": "assets/products/set-001/pieza-1-back.webp"
+        },
+        "spin": {
+          "enabled": false,
+          "frames": []
+        }
+      },
+      {
+        "name": "Pieza 2",
+        "images": {
+          "front": "assets/products/set-001/pieza-2-front.webp",
+          "back": "assets/products/set-001/pieza-2-back.webp"
+        },
+        "spin": {
+          "enabled": false,
+          "frames": []
+        }
+      }
+    ],
+    "spin": {
+      "enabled": false,
+      "frames": []
+    }
+  }
+]

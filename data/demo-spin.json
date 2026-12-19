@@ -1,0 +1,125 @@
+{
+  "id": "demo-spin",
+  "name": "DEMO · Prueba del giro 360°",
+  "collection": "Prueba",
+  "category": "Demo",
+  "price": 0,
+  "currency": "MXN",
+  "colors": [
+    {
+      "name": "Negro",
+      "hex": "#161616"
+    }
+  ],
+  "sizes": [
+    "Única"
+  ],
+  "available": true,
+  "description": "Prenda de prueba para comprobar el giro. Se ve solo con ?demo en la dirección. Puedes borrar esta carpeta y data/demo-spin.json cuando quieras.",
+  "images": {
+    "cover": "assets/demo-spin/000.webp",
+    "front": "assets/demo-spin/000.webp",
+    "back": "assets/demo-spin/180.webp"
+  },
+  "spin": {
+    "enabled": true,
+    "frames": [
+      {
+        "angle": 0,
+        "src": "assets/demo-spin/000.webp"
+      },
+      {
+        "angle": 15,
+        "src": "assets/demo-spin/015.webp"
+      },
+      {
+        "angle": 30,
+        "src": "assets/demo-spin/030.webp"
+      },
+      {
+        "angle": 45,
+        "src": "assets/demo-spin/045.webp"
+      },
+      {
+        "angle": 60,
+        "src": "assets/demo-spin/060.webp"
+      },
+      {
+        "angle": 75,
+        "src": "assets/demo-spin/075.webp"
+      },
+      {
+        "angle": 90,
+        "src": "assets/demo-spin/090.webp"
+      },
+      {
+        "angle": 105,
+        "src": "assets/demo-spin/105.webp"
+      },
+      {
+        "angle": 120,
+        "src": "assets/demo-spin/120.webp"
+      },
+      {
+        "angle": 135,
+        "src": "assets/demo-spin/135.webp"
+      },
+      {
+        "angle": 150,
+        "src": "assets/demo-spin/150.webp"
+      },
+      {
+        "angle": 165,
+        "src": "assets/demo-spin/165.webp"
+      },
+      {
+        "angle": 180,
+        "src": "assets/demo-spin/180.webp"
+      },
+      {
+        "angle": 195,
+        "src": "assets/demo-spin/195.webp"
+      },
+      {
+        "angle": 210,
+        "src": "assets/demo-spin/210.webp"
+      },
+      {
+        "angle": 225,
+        "src": "assets/demo-spin/225.webp"
+      },
+      {
+        "angle": 240,
+        "src": "assets/demo-spin/240.webp"
+      },
+      {
+        "angle": 255,
+        "src": "assets/demo-spin/255.webp"
+      },
+      {
+        "angle": 270,
+        "src": "assets/demo-spin/270.webp"
+      },
+      {
+        "angle": 285,
+        "src": "assets/demo-spin/285.webp"
+      },
+      {
+        "angle": 300,
+        "src": "assets/demo-spin/300.webp"
+      },
+      {
+        "angle": 315,
+        "src": "assets/demo-spin/315.webp"
+      },
+      {
+        "angle": 330,
+        "src": "assets/demo-spin/330.webp"
+      },
+      {
+        "angle": 345,
+        "src": "assets/demo-spin/345.webp"
+      }
+    ]
+  }
+}
