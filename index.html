@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MORAX'S DRIP | Streetwear EST. 2027</title>
+  <meta name="description" content="Catálogo digital de MORAX'S DRIP: streetwear premium. Recorre el showroom, gira cada prenda y pídela por mensaje.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MORAX'S DRIP | Streetwear EST. 2027">
+  <meta property="og:description" content="No copies el estilo. Haz que el estilo te copie. Catálogo digital de streetwear premium.">
+  <meta property="og:locale" content="es_MX">
+
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/branding/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/branding/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/branding/apple-touch-icon.png">
+
+  <link rel="preload" href="assets/fonts/unifrakturcook-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/branding/logo.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#catalogo">Ir al catálogo</a>
+
+  <header class="topbar" id="topbar">
+    <a class="topbar__brand" href="#inicio" aria-label="MORAX'S DRIP, inicio">
+      <img src="assets/branding/logo-small.webp" alt="MORAX'S DRIP" width="1072" height="367">
+    </a>
+    <nav class="topbar__nav" aria-label="Principal">
+      <a href="#inicio" data-nav="inicio">Inicio</a>
+      <a href="#catalogo" data-nav="catalogo">Catálogo</a>
+      <a href="#contacto" data-nav="contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <h1 class="hero__logo">
+        <img src="assets/branding/logo.webp" alt="MORAX'S DRIP, streetwear, EST. 2027" width="2144" height="733" fetchpriority="high">
+      </h1>
+      <p class="hero__slogan" data-site="slogan">NO COPIES EL ESTILO.<br>HAZ QUE EL ESTILO TE COPIE</p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#catalogo">Entrar al showroom</a>
+        <a class="btn btn--ghost" href="#contacto">Escríbenos</a>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalogo" aria-labelledby="catalogo-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 class="display" id="catalogo-title">Catálogo</h2>
+          <p class="section-head__text">Elige una prenda, gírala con el dedo o el ratón y pídela por mensaje.</p>
+        </header>
+      </div>
+
+      <div class="filters" id="filters-bar">
+        <div class="wrap filters__inner">
+          <div class="chips" id="chips" role="group" aria-label="Filtrar por categoría"></div>
+          <label class="switch">
+            <input type="checkbox" id="only-available">
+            <span class="switch__box" aria-hidden="true"></span>
+            <span>Solo disponibles</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <p class="count" id="count" aria-live="polite"></p>
+        <ul class="grid" id="grid"></ul>
+        <div class="empty" id="empty" hidden>
+          <p>No hay prendas con ese filtro.</p>
+          <button class="btn btn--ghost" type="button" id="reset-filters">Ver todo el catálogo</button>
+        </div>
+        <div class="alert" id="load-error" role="alert" hidden></div>
+        <noscript><p class="alert">El catálogo necesita JavaScript para mostrarse.</p></noscript>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto" aria-labelledby="contacto-title">
+      <div class="wrap contact__inner">
+        <div>
+          <h2 class="display" id="contacto-title">Pide tu prenda</h2>
+          <p class="contact__text">Mándanos un mensaje con la prenda, la talla y el color que quieres. Te respondemos con precio, disponibilidad y todos los detalles.</p>
+        </div>
+        <div class="contact__box">
+          <a class="btn btn--wa" data-wa href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path d="M9 8.5c.3 2.6 2.9 5.2 5.5 5.5l1.2-1.4-2-1-.9.7a4 4 0 0 1-1.8-1.8l.7-.9-1-2Z"/></svg>
+            Escribir por WhatsApp
+          </a>
+          <p class="contact__number">Número: <strong data-site="phone">56 1440 6755</strong></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/branding/logo-small.webp" alt="" width="1072" height="367" loading="lazy">
+    <p><span data-site="brand">MORAX'S DRIP</span> <span data-site="established">EST. 2027</span></p>
+  </footer>
+
+  <dialog class="product-dialog" id="product-dialog" aria-labelledby="detail-title">
+    <div class="product-dialog__body" id="product-body"></div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Cambia esta línea por tu dirección real cuando publiques el sitio:
+Sitemap: https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/sitemap.xml
